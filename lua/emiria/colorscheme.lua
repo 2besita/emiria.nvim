@@ -1,8 +1,8 @@
 local p = {
 	background_low    = "#fff5ff",
-	background        = "#FFf1FF",
-	background_high   = "#F2E4F2",
-	background_higher = "#e8d3e8",
+	background        = "#F2E4F2",
+	background_high   = "#e8d3e8",
+	background_higher = "#D6C3D6",
 	foreground        = "#645A7D",
 
 	grey          = "#a295a3",
