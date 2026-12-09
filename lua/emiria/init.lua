@@ -47,9 +47,7 @@ local function set_groups(colorscheme)
 
 		Normal = { fg = colorscheme.foreground, bg = bg },
 		LineNr = { fg = colorscheme.grey },
-		ColorColumn = {
-			bg = utils.shade(colorscheme.magenta_dark, 0.5, colorscheme.background_low),
-		},
+		ColorColumn = { bg = background_higher, },
 		Conceal = {},
 		Cursor = { fg = colorscheme.background_low, bg = colorscheme.foreground },
 		lCursor = { link = "Cursor" },
@@ -98,7 +96,7 @@ local function set_groups(colorscheme)
 		Question = { fg = colorscheme.hyacinth_dark },
 		QuickFixLine = { fg = colorscheme.magenta },
 		SpecialKey = { fg = colorscheme.lavender },
-		StatusLine = { fg = colorscheme.foreground, bg = bg },
+		StatusLine = { fg = colorscheme.foreground, bg = background_higher },
 		StatusLineNC = {
 			fg = colorscheme.grey,
 			bg = colorscheme.background_high,
